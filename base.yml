@@ -1878,7 +1878,7 @@ matches:
     replace: "memories"
     propagate_case: true
     word: true
-  - trigger: "sym"
+  - trigger: "fsym"
     replace: "system"
     propagate_case: true
     word: true
