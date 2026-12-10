@@ -2373,6 +2373,10 @@ matches:
     replace: "knowledge"
     propagate_case: true
     word: true
+  - trigger: "kwe"
+    replace: "knowledge"
+    propagate_case: true
+    word: true
   - trigger: "kwg"
     replace: "knowing"
     propagate_case: true
