@@ -2378,7 +2378,7 @@ matches:
     propagate_case: true
     word: true
   - trigger: "akwes"
-    replace: "acknowledge"
+    replace: "acknowledges"
     propagate_case: true
     word: true
   - trigger: "kwg"
