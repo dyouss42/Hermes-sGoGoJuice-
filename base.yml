@@ -1882,6 +1882,10 @@ matches:
     replace: "system"
     propagate_case: true
     word: true
+  - trigger: "sym"
+    replace: "system"
+    propagate_case: true
+    word: true
   - trigger: "syms"
     replace: "systems"
     propagate_case: true
