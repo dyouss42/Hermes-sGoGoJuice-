@@ -2381,6 +2381,10 @@ matches:
     replace: "acknowledges"
     propagate_case: true
     word: true
+  - trigger: "akwe"
+    replace: "acknowledge"
+    propagate_case: true
+    word: true
   - trigger: "kwg"
     replace: "knowing"
     propagate_case: true
