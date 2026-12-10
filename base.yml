@@ -2382,7 +2382,7 @@ matches:
     propagate_case: true
     word: true
   - trigger: "akweg"
-    replace: "acknowledge"
+    replace: "acknowledging"
     propagate_case: true
     word: true
   - trigger: "kwg"
