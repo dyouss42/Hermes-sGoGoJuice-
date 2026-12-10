@@ -1879,7 +1879,7 @@ matches:
     propagate_case: true
     word: true
   - trigger: "fsym"
-    replace: "system"
+    replace: "file system"
     propagate_case: true
     word: true
   - trigger: "sym"
