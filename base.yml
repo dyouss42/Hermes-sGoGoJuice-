@@ -1882,8 +1882,8 @@ matches:
     replace: "file system"
     propagate_case: true
     word: true
-  - trigger: "fsym"
-    replace: "file system"
+  - trigger: "fsyms"
+    replace: "file systems"
     propagate_case: true
     word: true
   - trigger: "sym"
