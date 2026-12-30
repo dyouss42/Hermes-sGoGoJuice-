@@ -2686,6 +2686,6 @@ matches:
         type: form
         params:
           layout: |
-            Color: [[book]]
+            Color: [[color]]
     replace: |
       <span style="color: Violet; font-weight: bold;">code here</span>
