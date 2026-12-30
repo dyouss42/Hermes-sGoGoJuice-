@@ -2688,4 +2688,4 @@ matches:
           layout: |
             Bible book and Chapter: [[book]]
     replace: |
-      
+      <span style="color: Violet; font-weight: bold;">Javascript</span>
