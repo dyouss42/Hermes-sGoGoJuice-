@@ -55,7 +55,6 @@ matches:
     replace: "having"
     word: true
     propagate_case: true
-  
   - trigger: "emns"
     replace: "emotions"
     word: true
