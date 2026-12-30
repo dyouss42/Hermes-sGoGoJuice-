@@ -2679,7 +2679,7 @@ matches:
             .map(p => p.file.link)
         );
         ```
-  - trigger: ";chap"
+  - trigger: ";span"
     force_mode: clipboard
     vars:
       - name: ref
