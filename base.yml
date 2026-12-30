@@ -2689,4 +2689,4 @@ matches:
             Color: [[color]]
             Code: [[code]]
     replace: |
-      <span style="color: Violet; font-weight: bold;">code here</span>
+      <span style="color: {{}}; font-weight: bold;">code here</span>
