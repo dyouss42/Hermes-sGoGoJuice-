@@ -2679,4 +2679,12 @@ matches:
             .map(p => p.file.link)
         );
         ```
-  
+  - trigger: ";chap"
+    force_mode: clipboard
+    vars:
+      - name: ref
+        type: form
+        params:
+          layout: |
+            Bible book and Chapter: [[book]]
+    replace: |
