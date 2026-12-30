@@ -47,6 +47,10 @@ matches:
     replace: "emotion"
     word: true
     propagate_case: true
+  - trigger: "hv"
+    replace: "emotion"
+    word: true
+    propagate_case: true
   - trigger: "emns"
     replace: "emotions"
     word: true
