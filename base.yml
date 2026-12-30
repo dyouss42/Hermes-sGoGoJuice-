@@ -2686,6 +2686,6 @@ matches:
         type: form
         params:
           layout: |
-            Bible book and Chapter: [[book]]
+            C: [[book]]
     replace: |
       <span style="color: Violet; font-weight: bold;">code here</span>
